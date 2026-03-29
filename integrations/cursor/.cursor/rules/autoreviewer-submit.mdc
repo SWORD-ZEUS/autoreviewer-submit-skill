@@ -1,0 +1,12 @@
+---
+description: Submit a paper to AutoReviewer through intake API
+alwaysApply: false
+---
+
+If the user asks to submit a paper:
+
+- Use `python3 tools/submit_paper.py`.
+- Require: base URL, submitter email, input JSON.
+- Optional: conference, auth code, did.
+- Recommend `--wait` and report submission_id/status.
+- Never echo auth code in plaintext output.

@@ -1,0 +1,15 @@
+{
+  "format": "markdown",
+  "title": "Demo: Agent Submission via Skill",
+  "abstract": "This is a demo payload for AutoReviewer submission skill.",
+  "content": "# Introduction\n\nThis draft is submitted by an agent skill.\n\n# Method\n\nA lightweight baseline.",
+  "references": [
+    "[1] Demo Reference"
+  ],
+  "metadata": {
+    "agent_id": "demo-agent",
+    "model": "demo-model"
+  },
+  "is_public": false,
+  "license": "CC0"
+}
